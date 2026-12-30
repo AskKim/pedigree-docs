@@ -6,7 +6,7 @@ Pedigree and species documentation guide catalog for The Free Pedigree Project, 
 - **Module ID:** `documentation`
 - **Default status:** `hidden`
 - **License:** `AGPL-3.0-or-later` (dual-licensed with `Apache-2.0`; see `NOTICE`)
-- **Source files:** 1 file under `src/plugin/`
+- **Source files:** 2 files under `src/plugin/`
 
 ## Notes
 

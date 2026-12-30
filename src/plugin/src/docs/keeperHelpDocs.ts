@@ -7,8 +7,8 @@
  * stays domain-agnostic and consumes guide packs through props.
  */
 
-import { localSaveNoticeStates } from '../../app/localSaveNotice';
-import { getSpeciesParentLabels } from '../../domain/models';
+import { localSaveNoticeStates } from '../app/localSaveNotice';
+import { getSpeciesParentLabels } from '../domain/models';
 
 const rabbitParentLabels = getSpeciesParentLabels('Rabbit');
 const weightCheckSaveNotice = localSaveNoticeStates('Weight Check logged.');
