@@ -26,8 +26,9 @@ export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   title: 'Pedigree Documentation & Species Guides Pack',
   defaultStatus: 'hidden',
   hostDependencies: Object.freeze([]),
-  sourceFileCount: 1,
+  sourceFileCount: 2,
   sourceFiles: Object.freeze([
     'src/docs/guidesCatalog.ts',
+    'src/docs/keeperHelpDocs.ts',
   ]),
 });
