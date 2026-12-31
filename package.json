@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-docs",
-  "version": "0.1.0-alpha.1",
+  "version": "0.1.0-alpha.2",
   "private": false,
   "description": "Pedigree and species documentation guide catalog for The Free Pedigree Project, designed to feed into @askkim/pwa-docs.",
   "license": "AGPL-3.0-or-later",
@@ -25,7 +25,11 @@
       "types": "./dist/pluginManifest.d.ts",
       "import": "./dist/pluginManifest.js"
     },
-    "./source/*": "./src/plugin/*"
+    "./source/*": "./src/plugin/*",
+    "./keeperHelpDocs": {
+      "types": "./src/plugin/src/docs/keeperHelpDocs.ts",
+      "import": "./src/plugin/src/docs/keeperHelpDocs.ts"
+    }
   },
   "files": [
     "dist",

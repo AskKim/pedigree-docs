@@ -8,7 +8,7 @@
  */
 
 import { localSaveNoticeStates } from '../app/localSaveNotice';
-import { getSpeciesParentLabels } from '../domain/models';
+import { getSpeciesParentLabels } from '@askkim/pedigree-host/domain/models';
 
 const rabbitParentLabels = getSpeciesParentLabels('Rabbit');
 const weightCheckSaveNotice = localSaveNoticeStates('Weight Check logged.');
